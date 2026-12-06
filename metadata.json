@@ -1,0 +1,6 @@
+{
+  "name": "AeroVibe — Generic Corporate Landing Template",
+  "description": "Reusable, config-driven corporate landing page template built with modular React components and semantic design tokens.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

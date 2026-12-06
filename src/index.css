@@ -1,0 +1,69 @@
+@import "tailwindcss";
+
+/*
+ * Generic Template Design Tokens
+ * Update these CSS custom properties to adapt the template to any brand identity.
+ */
+:root {
+  --brand-primary: #256173;
+  --brand-primary-hover: #1d4e5d;
+  --brand-heading: #1b5466;
+  --brand-panel: rgba(36, 98, 117, 0.86);
+  --surface-canvas: #ffffff;
+  --surface-subtle: #f4f6f7;
+  --surface-card: #eef1f3;
+  --surface-footer-base: #e2e6e9;
+  --ink-primary: #1a2a32;
+  --ink-secondary: #4e5f6a;
+  --ink-muted: #7c8d97;
+  --glow-mint: rgba(206, 238, 229, 0.52);
+  --glow-sand: rgba(247, 234, 204, 0.58);
+}
+
+@theme {
+  --font-display: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "DM Sans", ui-sans-serif, system-ui, sans-serif;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    color: var(--ink-primary);
+    background-color: var(--surface-canvas);
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: var(--font-display);
+  }
+}
+
+.about-ambient-bg {
+  background:
+    radial-gradient(circle at 62% 72%, var(--glow-sand) 0%, rgba(255, 255, 255, 0) 48%),
+    radial-gradient(circle at 46% 78%, var(--glow-mint) 0%, rgba(255, 255, 255, 0) 42%),
+    #ffffff;
+}
+
+.tech-ambient-bg {
+  background:
+    radial-gradient(circle at 75% 75%, var(--glow-sand) 0%, rgba(255, 255, 255, 0) 52%),
+    radial-gradient(circle at 38% 68%, var(--glow-mint) 0%, rgba(255, 255, 255, 0) 45%),
+    #ffffff;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
